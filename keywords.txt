@@ -1,0 +1,47 @@
+PRIMARY KEYWORD
+cloud engineer job support
+
+SECONDARY KEYWORDS
+AWS job support
+Azure job support
+GCP job support
+cloud architecture support
+real-time cloud support
+AWS IAM debugging
+serverless job support
+
+LONG-TAIL KEYWORDS
+real-time AWS cloud engineer job support
+Azure AKS networking issue help
+AWS VPC peering debugging
+GCP BigQuery performance support
+cloud cost optimization help
+AWS Lambda cold start fix
+multi-cloud architecture support
+AWS Organizations multi-account help
+
+COUNTRY KEYWORDS
+cloud engineer job support USA
+AWS support Canada
+Azure support UK
+GCP support Europe
+cloud engineering help Australia
+AWS job support Singapore
+Azure support Germany
+
+TECHNOLOGY KEYWORDS
+AWS EC2 EKS support
+Azure AKS help
+GCP GKE support
+Terraform AWS help
+AWS Lambda debugging
+CloudFormation support
+AWS CDK help
+Kubernetes cloud support
+
+LEAD-INTENT KEYWORDS
+urgent cloud support
+AWS production issue help
+Azure debugging help
+cloud engineer stuck on task
+same day cloud expert help
